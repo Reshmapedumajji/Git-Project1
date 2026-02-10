@@ -1,1 +1,2 @@
-# Git-Project1
+This is my first Git project.
+Created using GitHub browser.
